@@ -4,19 +4,21 @@ import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { ChevronLeft, ChevronRight } from "lucide-react"
 
+const BASE = '/CaffeOn-Version-Final'
+
 const slides = [
   {
-    image: "/colombian-coffee-plantation-mountains-sunrise-prem.jpg",
+    image: `${BASE}/colombian-coffee-plantation-mountains-sunrise-prem.jpg`,
     title: "Del Origen a la Mesa",
     subtitle: "Café de especialidad colombiano para alta cocina",
   },
   {
-    image: "/artisan-coffee-roasting-process-premium-beans-clos.jpg",
+    image: `${BASE}/artisan-coffee-roasting-process-premium-beans-clos.jpg`,
     title: "Calidad Constante",
     subtitle: "Trazabilidad completa desde la finca hasta tu negocio",
   },
   {
-    image: "/fine-dining-coffee-service-elegant-restaurant-prem.jpg",
+    image: `${BASE}/fine-dining-coffee-service-elegant-restaurant-prem.jpg`,
     title: "Alta Cocina",
     subtitle: "Experiencias únicas para negocios que valoran la excelencia",
   },
